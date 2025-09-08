@@ -1,2 +1,2 @@
 # TesteJogoDaForca
-Criação de um jogo da forca simples em C++
+Tentativa de criar um jogo da forca básico e testar meus conhecimentos em C++.
